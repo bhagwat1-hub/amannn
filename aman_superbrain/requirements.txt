@@ -1,0 +1,10 @@
+# Optional full-feature dependencies. AMAN can run in local CLI mode without them.
+openai>=1.40.0
+SpeechRecognition>=3.10.0
+openai-whisper>=20231117
+pyttsx3>=2.90
+pyautogui>=0.9.54
+opencv-python>=4.10.0.84
+ultralytics>=8.2.0
+# Microphone support may also require OS audio drivers and PyAudio/PortAudio.
+# Install PyAudio separately only when needed for your platform.
